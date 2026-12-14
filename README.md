@@ -5,7 +5,7 @@ A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecti
 > Version: 2.9.15  
 > Target site: https://music.apple.com/  
 > Userscript manager: Tampermonkey  
-> Source file: [`A2iD.Quality.Inspector.v2.9.15.js`](A2iD.Quality.Inspector.v2.9.15.js)
+> Source file: [`A2iD-Quality.Inspector.v2.9.15.js`](A2iD-Quality.Inspector.v2.9.15.js)
 
 ## Features
 
@@ -34,14 +34,14 @@ These labels describe the expected access path, not a guarantee that Apple will 
 
 Open the raw userscript file:
 
-https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD.Quality.Inspector.v2.9.15.js
+https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.15.js
 
 If Tampermonkey does not show its installation screen automatically, use Option B.
 
 ### Option B — Add it manually
 
 1. Install and enable Tampermonkey in a supported Firefox browser.
-2. Open the userscript file from this repository: `A2iD_Quality_Inspector.user.js`.
+2. Open the userscript file from this repository: `A2iD-Quality.Inspector.v2.9.15.js`.
 3. Copy the complete file contents.
 4. Open the Tampermonkey dashboard and create a new script.
 5. Replace the editor contents with the copied script and save.
@@ -92,7 +92,7 @@ This repository packages the v2.9.15 source. Browser/device integration testing 
 
 ## Author
 
-• A2iD 🌺 — **[Telegram](https://t.me/theA2id)** | **[Gmail](mailto:extraforusetemp@gmail.com)**
+**• A2iD 🌺 — [Telegram](https://t.me/theA2id)** | **[Gmail](mailto:extraforusetemp@gmail.com)**
 
 ---
 

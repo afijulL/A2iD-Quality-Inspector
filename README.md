@@ -2,7 +2,7 @@
 
 A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecting catalog quality information, artwork, lyrics, metadata, credits, regional availability, and playlist tracks.
 
-(assets/Master.jpg)
+https://github.com/afijulL/A2iD-Quality-Inspector/blob/main/asset/Master.jpg
 
 > Version: 2.9.15  
 > Target site: https://music.apple.com/  

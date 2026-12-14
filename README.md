@@ -2,6 +2,8 @@
 
 A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecting catalog quality information, artwork, lyrics, metadata, credits, regional availability, and playlist tracks.
 
+![Tool Preview 🌀](assets/Master.jpg)
+
 > Version: 2.9.15  
 > Target site: https://music.apple.com/  
 > Userscript manager: Tampermonkey  

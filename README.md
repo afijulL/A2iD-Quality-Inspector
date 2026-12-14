@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Inspect Apple Music beyond playback.</strong><br>
-  Quality • Artwork • Lyrics • Metadata
+  `Quality • Artwork • Lyrics • Metadata`
 </p>
 
 <p align="center">
@@ -230,10 +230,10 @@ A2iD is designed with **Firefox on Android as the primary focus**, while also ta
 
 | Component | Target |
 |---|---|
-| Website | Apple Music Web |
-| Browser priority | Firefox Android |
-| Additional target | Desktop Firefox |
-| Userscript manager | Tampermonkey |
+| Website | `Apple Music Web` |
+| Browser priority | `Firefox Android` |
+| Additional target | `Desktop Firefox` |
+| Userscript manager | `Tampermonkey` |
 
 Actual behaviour can vary with browser and userscript-manager versions, device resources, Apple Music website changes, account access, storefront and available content.
 

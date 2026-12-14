@@ -296,7 +296,6 @@ Use the project channels below to get in touch.
 |---|---|
 | `A2iD-Quality.Inspector.v2.9.15.js` | Main userscript |
 | `CHANGELOG.md` | Version history |
-| `asset/Master.jpg` | Existing project artwork |
 | `assets/a2id-readme-banner.png` | README banner |
 | `assets/a2id-avatar.png` | Square A2iD avatar |
 
@@ -304,7 +303,7 @@ Use the project channels below to get in touch.
 
 **A2iD**
 
-- [GitHub Repository](https://github.com/afijulL/A2iD-Quality-Inspector)
+- [GitHub Repository](https://github.com/afijulL/A2iD-Quality-Inspector) ✨
 - [Telegram](https://t.me/theA2id)
 - [Email](mailto:extraforusetemp@gmail.com)
 

@@ -24,7 +24,7 @@ A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecti
 
 - 🟢🟢🟢 **No active Apple Music subscription required** — feature uses publicly available/catalog information or assets.
 - 🔴🔴🔴 **Active Apple Music subscription required** — feature needs subscriber playback access/tokens.
-- 🟣🟣🟣 **Conditional / Apple-data dependent** — availability varies with Apple's API responses, storefront data, or the content supplied for a track.
+- 🟣🟣🟣 **Partial / Conditional / Apple-data dependent** — availability varies with Apple's API responses, storefront data, or the content supplied for a track.
 
 These labels describe the expected access path, not a guarantee that Apple will return data for every item.
 

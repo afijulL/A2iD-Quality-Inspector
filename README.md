@@ -92,7 +92,7 @@ This repository packages the v2.9.15 source. Browser/device integration testing 
 
 ## Author
 
-**A2iD 🌺** — <https://t.me/theA2id>
+**• A2iD 🌺** — 💯 [Telegram](https://t.me/theA2iD) | 💶 [Gmail](mailto:extraforusetemp@gmail.com)
 
 ---
 

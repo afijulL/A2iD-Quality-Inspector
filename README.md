@@ -5,7 +5,7 @@ A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecti
 > Version: 2.9.15  
 > Target site: https://music.apple.com/  
 > Userscript manager: Tampermonkey  
-> Source file: [`A2iD_Quality_Inspector.user.js`](A2iD_Quality_Inspector.user.js)
+> Source file: [`A2iD.Quality.Inspector.v2.9.15.js`](A2iD.Quality.Inspector.v2.9.15.js)
 
 ## Features
 
@@ -34,7 +34,7 @@ These labels describe the expected access path, not a guarantee that Apple will 
 
 Open the raw userscript file:
 
-https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD_Quality_Inspector.user.js
+https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD.Quality.Inspector.v2.9.15.js
 
 If Tampermonkey does not show its installation screen automatically, use Option B.
 

@@ -5,7 +5,7 @@ A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecti
 > **Version:** 2.9.15  
 > **Target site:** <https://music.apple.com/>  
 > **Userscript manager:** Tampermonkey  
-> **Source file:** [`A2iD_Quality_Inspector.user.js`](./A2iD_Quality_Inspector.user.js)
+> **Source file:** [`A2iD-Quality-Inspector/blob/A2iD.Quality.Inspector.v2.9.15.js`](./A2iD.Quality.Inspector.v2.9.15.js)
 
 ## Features
 
@@ -22,9 +22,9 @@ A Tampermonkey userscript for Apple Music on the web. It adds tools for inspecti
 
 ## Subscription indicators used in A2iD documentation
 
-- 🟢 **No active Apple Music subscription required** — feature uses publicly available/catalog information or assets.
-- 🔴 **Active Apple Music subscription required** — feature needs subscriber playback access/tokens.
-- 🟣 **Conditional / Apple-data dependent** — availability varies with Apple's API responses, storefront data, or the content supplied for a track.
+- 🟢🟢🟢 **No active Apple Music subscription required** — feature uses publicly available/catalog information or assets.
+- 🔴🔴🔴 **Active Apple Music subscription required** — feature needs subscriber playback access/tokens.
+- 🟣🟣🟣 **Conditional / Apple-data dependent** — availability varies with Apple's API responses, storefront data, or the content supplied for a track.
 
 These labels describe the expected access path, not a guarantee that Apple will return data for every item.
 

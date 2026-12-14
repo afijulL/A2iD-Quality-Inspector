@@ -21,7 +21,7 @@
   &nbsp;·&nbsp;
   <a href="https://t.me/theA2id">Telegram</a>
   &nbsp;·&nbsp;
-  <a href="mailto:extraforusetemp@gmail.com">Contact</a>
+  <a href="mailto:a2id.code@gmail.com">Contact</a>
 </p>
 
 ---
@@ -305,7 +305,7 @@ Use the project channels below to get in touch.
 
 - [GitHub Repository](https://github.com/afijulL/A2iD-Quality-Inspector) ✨
 - [Telegram](https://t.me/theA2id)
-- [Email](mailto:extraforusetemp@gmail.com)
+- [Email](mailto:a2id.code@gmail.com)
 
 ---
 

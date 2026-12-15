@@ -1,16 +1,30 @@
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" alt="Apple Music" width="180">
+<div align="center">
 
-<h1 align="center">AM-A2iD<br></h1>
+<a id="readme"></a>
+<a href="#readme">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" width="110" alt="Apple Music">
+</a>
 
- align="center">
-  <a href="https://github.com/afijulL/AM-A2iD">
-    <img src="https://img.shields.io/badge/version-2.9.16-blue?style=for-the-badge" alt="Version 2.9.16">
+<h1>AM-A2iD</h1>
+
+<p><em>Inspect beyond Apple Music Playback.</em></p>
+
+<p>
+  <a href="#version-history">
+    <img src="https://img.shields.io/badge/Latest-2.9.16-8B1E3F?style=for-the-badge" alt="Latest version 2.9.16">
   </a>
-  <img src="https://img.shields.io/badge/platform-Apple%20Music-black?style=for-the-badge" alt="Apple Music Web">
-  <img src="https://img.shields.io/badge/manager-Tampermonkey-orange?style=for-the-badge" alt="Tampermonkey">
-  <img src="https://img.shields.io/badge/browser-Firefox-purple?style=for-the-badge" alt="Firefox">
+  <a href="https://music.apple.com/" title="Apple Music">
+    <img src="https://img.shields.io/badge/Apple_Music-FA243C?style=for-the-badge&logo=applemusic&logoColor=white" alt="Apple Music">
+  </a>
+  <a href="https://t.me/theA2iD" title="Telegram">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="https://github.com/afijulL" title="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
+</div>
 A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
 
 - It brings music quality inspection, artwork information, lyrics tools, metadata, credits and regional availability checks into one interface.

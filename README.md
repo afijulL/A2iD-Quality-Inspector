@@ -420,7 +420,7 @@ AM-A2iD/
 
 **[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
 
-- Ideas & Suggestions Are Always Welcomed.
+- Got an idea? Drop it in—we're all ears.
 
 > For questions, bug reports and project-related discussions, use the contact links above.
 

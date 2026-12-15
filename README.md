@@ -38,7 +38,7 @@ Built with an Android Firefox-first focus, while also targeting Desktop Firefox.
 | Target | [music.apple.com](https://music.apple.com/) |
 | Userscript manager | Tampermonkey |
 | Main browsers | Firefox Android · Desktop Firefox |
-| Maintainer | A2iD |
+| Maintainer | `A2iD` |
 
 ## Contents
 

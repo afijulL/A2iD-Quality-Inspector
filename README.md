@@ -341,7 +341,7 @@ If you encounter a reproducible bug, please provide:
 - Steps to reproduce the issue.
 - Relevant diagnostic output after checking it for private information.
 
-**[Open a GitHub issue](https://github.com/afijulL/A2iD-Quality-Inspector/issues)**
+**- [Open an issue](https://github.com/afijulL/A2iD-Quality-Inspector/issues)**
 
 Clear reproduction steps and relevant diagnostic information make problems easier to investigate.
 

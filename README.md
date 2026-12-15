@@ -223,7 +223,7 @@ The information shown depends on the content type and data Apple makes available
 | Now Playing | Current item inspection |
 | Diagnostics | Troubleshooting and cache tools |
 
-## Understanding Quality Information
+## 🐾 Understanding Quality Information
 
 A2iD distinguishes between verified playback information and catalog-level quality availability.
 
@@ -248,7 +248,7 @@ These values describe catalog availability. They must not be interpreted as meas
 
 For playlists containing multiple quality tiers, mixed-tier information is retained and the available maximum tier is shown.
 
-## Subscription and Data Access
+## 💎 Subscription and Data Access
 
 Feature availability depends on Apple's account access, session data, storefront and content responses.
 
@@ -258,7 +258,7 @@ Feature availability depends on Apple's account access, session data, storefront
 
 These are general access expectations, not guarantees that every item or field will be available.
 
-## Compatibility
+## 📱 Compatibility
 
 | Environment | Priority |
 |---|---|
@@ -286,7 +286,7 @@ Behaviour may vary depending on:
 - Regional availability and credits may be incomplete or unknown.
 - Features may change or stop working if Apple changes its website or data responses.
 
-## Troubleshooting
+## 🛠️ Troubleshooting
 
 | Problem | What to check |
 |---|---|
@@ -352,13 +352,12 @@ A2iD-Quality-Inspector/
 
 The root directory contains the current userscript. Previous versions are retained in the archive.
 
-## Maintainer
+## 🧬 Maintainer
 
 **A2iD**
 
-- GitHub: [afijulL](https://github.com/afijulL)
-- Telegram: [theA2iD](https://t.me/theA2iD)
-- Email: [a2id.code@gmail.com](mailto:a2id.code@gmail.com)
+**[Telegram](https://t.me/theA2iD) 🪀 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)**
+ 🧶
 
 For questions, bug reports and project-related discussions, use the contact links above.
 

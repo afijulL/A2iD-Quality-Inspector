@@ -234,7 +234,7 @@ Before installing AM-A2iD, you need:
 1. Install and enable [Tampermonkey](https://www.tampermonkey.net/) in Firefox.
 2. Open the current A2iD userscript:
 
-   **[Install AM-A2iD Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/AM-A2iD/main/A2iD-Script.v2.9.16.js)**
+   **[Install AM-A2iD Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/AM-A2iD/main/AM-A2iD-Script.v2.9.16.js)**
 
 3. Follow the userscript installation prompt.
 4. Open or reload [Apple Music](https://music.apple.com/).
@@ -242,7 +242,7 @@ Before installing AM-A2iD, you need:
 
 ### Method 2 — Manual installation
 
-1. Open the [v2.9.16 userscript source](A2iD-Script.v2.9.16.js).
+1. Open the [v2.9.16 userscript source](AM-A2iD-Script.v2.9.16.js).
 2. Copy the complete source.
 3. Open the Tampermonkey dashboard.
 4. Create a new userscript.
@@ -397,13 +397,13 @@ For detailed release changes, see the **[CHANGELOG](CHANGELOG.md)**.
 ```text
 AM-A2iD/
 │
-├── A2iD-Script.v2.9.16.js
+├── AM-A2iD-Script.v2.9.16.js
 ├── README.md
 ├── CHANGELOG.md
 │
 ├── archive/
 │   └── v2.9.15/
-│       └── A2iD-Script.v2.9.15.js
+│       └── AM-A2iD-Script.v2.9.15.js
 │
 ├── docs/
 │   ├── BRANDING-ASSETS.md

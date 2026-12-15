@@ -36,26 +36,26 @@ The project is designed with Firefox for Android as its primary browser target, 
 
 ## Contents
 
-- 🎡 [Overview](#overview)
-- ✨ [Features](#features)
-  - [Quality Inspector](#quality-inspector)
-  - [Artwork Inspector](#artwork-inspector)
-  - [Lyrics Inspector](#lyrics-inspector)
-  - [Metadata and Credits](#metadata-and-credits)
-  - [Region Checker](#region-checker)
-  - [Now Playing](#now-playing)
+- [🎡 Overview](#overview)
+- [✨ Features](#features)
+  - [🎑 Quality Inspector](#quality-inspector)
+  - [🫧 Artwork Inspector](#artwork-inspector)
+  - [☁️ Lyrics Inspector](#lyrics-inspector)
+  - [🍡 Metadata and Credits](#metadata-and-credits)
+  - [🧧 Region Checker](#region-checker)
+  - [💽 Now Playing](#now-playing)
   - [Diagnostics and Cache](#diagnostics-and-cache)
-- 📋 [Requirements](#requirements)
-- 📦 [Installation](#installation)
-- 🫧 [How to Use](#how-to-use)
-- 🐾 [Understanding Quality Information](#understanding-quality-information)
-- 🍡 [Subscription and Data Access](#subscription-and-data-access)
-- 🎑 [Compatibility](#compatibility)
-- 🌀 [Limitations](#limitations)
-- 🛠️ [Troubleshooting](#troubleshooting)
-- 🍫 [Reporting Issues](#reporting-issues)
-- 🪸 [Version History](#version-history)
-- 🪀 [Repository Structure](#repository-structure)
+- [📋 Requirements](#requirements)
+- [📦 Installation](#installation)
+- [🪀 How to Use](#how-to-use)
+- [🐾 Understanding Quality Information](#understanding-quality-information)
+- [💎 Subscription and Data Access](#subscription-and-data-access)
+- [📱 Compatibility](#compatibility)
+- [🎲 Limitations](#limitations)
+- [🛠️ Troubleshooting](#troubleshooting)
+- [🧶 Reporting Issues](#reporting-issues)
+- [🍫 Version History](#version-history)
+- [🎍 Repository Structure](#repository-structure)
 - 🍥 [Maintainer](#maintainer)
 - 📝 [Disclaimer](#disclaimer)
 
@@ -274,7 +274,7 @@ Behaviour may vary depending on:
 - Account and subscription access.
 - Storefront and content availability.
 
-## Limitations
+## 🎲 Limitations
 
 - A2iD is an inspection userscript, not a standalone music player.
 - It does not decrypt protected Apple Music audio.

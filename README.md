@@ -36,7 +36,7 @@ The project is designed with Firefox for Android as its primary browser target, 
 
 ## Contents
 
-- [🎡 Overview](#overview)
+- [🎡 Overview](#🎡overview)
 - [✨ Features](#features)
   - [🎑 Quality Inspector](#quality-inspector)
   - [🫧 Artwork Inspector](#artwork-inspector)

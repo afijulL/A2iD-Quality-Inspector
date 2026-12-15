@@ -307,10 +307,8 @@ Use the project channels below to get in touch.
 
 **A2iD**
 
-- [GitHub Repository](https://github.com/afijulL/A2iD-Quality-Inspector) ✨
-- [Telegram](https://t.me/theA2id)
-- [Email](mailto:a2id.code@gmail.com)
-
+**[Telegram](https://t.me/theA2id) 💤 | [GitHub](https://github.com/afijulL/A2iD-Quality-Inspector) 🎑 | [Email](mailto:a2id.code@gmail.com) 🫧**
+  
 ---
 
 <p align="center">

@@ -44,6 +44,7 @@ AM-A2iD Inspector is a Tampermonkey userscript that helps explore technical info
   - [🧧 Region Checker](#region-checker)
   - [🗺️ Supported Regions](#supported-regions)
   - [💽 Now Playing](#now-playing)
+  - [✨ Interface & Theme](#theme)
   - [🔬 Diagnostics and Cache](#diagnostics-and-cache)
 - [📋 Requirements](#requirements)
 - [📦 Installation](#installation)
@@ -201,6 +202,22 @@ AM-A2iD Region Checker currently supports **25 Apple Music storefronts**:
 A compact Now Playing indicator helps identify the current Apple Music item.
 
 - It includes an Inspect action for the current item when the necessary page information is available.
+
+<a id="theme"></a>
+## ✨ Interface & Theme
+
+AM-A2iD features a compact, iOS-inspired interface built around Apple's visual language. Its vibrant styling, clean layouts and focused controls aim to provide a familiar, modern inspection experience without unnecessary visual clutter.
+
+Designed with lightweight performance in mind, the interface prioritizes readability, efficient navigation and usability across Firefox for Android and Desktop.
+
+### 🌓 Appearance Modes
+
+| Mode | Description |
+|---|---|
+| 🌙 Dark Mode | Dark surfaces with vibrant accents for comfortable viewing in low-light environments. |
+| ☀️ Light Mode | Light surfaces with clear contrast for a bright, clean appearance. |
+
+> AM-A2iD supports both appearance modes to suit different viewing preferences.
 
 <a id="diagnostics-and-cache"></a>
 ### 🔬 Diagnostics and Cache

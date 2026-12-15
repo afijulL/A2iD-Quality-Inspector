@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Apple Music A2iD Quality Inspector
+// @name         AM-A2iD Inspector
 // @namespace    https://music.apple.com/
 // @version      2.9.16
 // @description  Low-RAM iOS-vibrancy Apple Music Web A2iD inspector for Firefox Android & Desktop. Features trait-accurate Quality & verified HLS bit-depth/sample-rate reporting, 100+ track playlist pagination, clean Salt Player lyrics with <transliterations> & three-tier star indicators, 25-region API availability & regional quality comparison, multi-track credits, max-resolution Artwork, seekable Animated Artwork .MP4, live Now Playing chip, and All-in-One Bundle .ZIP.

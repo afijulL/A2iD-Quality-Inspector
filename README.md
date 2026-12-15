@@ -59,7 +59,7 @@ The project is designed with Firefox for Android as its primary browser target, 
 - 🍥 [Maintainer](#maintainer)
 - 📝 [Disclaimer](#disclaimer)
 
-## Overview
+## 🎡 Overview
 
 | Information | Details |
 |---|---|
@@ -72,7 +72,7 @@ The project is designed with Firefox for Android as its primary browser target, 
 | Project type | Browser userscript |
 | Interface language | English |
 
-## Features
+## ✨ Features
 
 ### Quality Inspector
 
@@ -163,7 +163,7 @@ Available Tampermonkey menu commands:
 
 Always review diagnostic output for private information before sharing it.
 
-## Requirements
+## 📋 Requirements
 
 Before installing A2iD, you need:
 
@@ -174,7 +174,7 @@ Before installing A2iD, you need:
 
 Some features also depend on Apple's account access, session information and the availability of specific catalog or playback data.
 
-## Installation
+## 📦 Installation
 
 ### Method 1 — Direct installation
 

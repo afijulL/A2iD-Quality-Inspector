@@ -25,13 +25,13 @@
 </p>
 
 </div>
-A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
+AM-A2iD Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
 
 - It brings music quality inspection, artwork information, lyrics tools, metadata, credits and regional availability checks into one interface.
 
 - The project is designed with Firefox for Android as its primary browser target, while also supporting Desktop Firefox.
 
-> A2iD is an inspection tool, not a standalone music player or an audio decryption utility.
+> AM-A2iD is an inspection tool, not a standalone music player or an audio decryption utility.
 
 ## Contents
 
@@ -42,6 +42,7 @@ A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical
   - [☁️ Lyrics Inspector](#lyrics-inspector)
   - [🍡 Metadata and Credits](#metadata-and-credits)
   - [🧧 Region Checker](#region-checker)
+  - [🗺️ Supported Regions](#supported-regions)
   - [💽 Now Playing](#now-playing)
   - [🔬 Diagnostics and Cache](#diagnostics-and-cache)
 - [📋 Requirements](#requirements)
@@ -63,10 +64,10 @@ A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical
 
 | Information | Details |
 |---|---|
-| Project | A2iD Quality Inspector |
+| Project | `AM-A2iD` |
 | Current version | `2.9.16` |
 | Platform | Apple Music Web |
-| Userscript manager | Tampermonkey |
+| Userscript manager | `Tampermonkey` |
 | Primary browser | Firefox for Android |
 | Additional browser | Desktop Firefox |
 | Project type | Browser userscript |
@@ -109,7 +110,7 @@ ffmpeg -i "PASTE_M3U8_URL" -c copy Square_Animated.mp4
 ```
 - Your File Will be Saved as 'Square_Animated.mp4'.
 
-Animated artwork and media processing depend on the assets and data provided by Apple.
+> Animated artwork and media processing depend on the assets and data provided by Apple.
 
 <a id="lyrics-inspector"></a>
 ### ☁️ Lyrics Inspector
@@ -128,7 +129,7 @@ Work with different lyrics formats and their available timing information.
 - Instrumental and no-lyrics detection.
 - Salt Player-oriented formatting.
 
-The availability and completeness of lyrics depend on the content supplied by Apple.
+> The availability and completeness of lyrics depend on the content supplied by Apple.
 
 <a id="metadata-and-credits"></a>
 ### 🍡 Metadata and Credits
@@ -150,45 +151,80 @@ Inspect catalog information associated with supported Apple Music content.
 
 Check content availability across **25 configured Apple Music storefronts**.
 
-The checker can report:
+**The checker can report:**
 
 - Available
 - Unavailable
 - Unknown
 - Error
 
-Regional quality information is also displayed when returned by Apple.
+> Regional quality information is also displayed when returned by Apple.
+
+<a id="supported-regions"></a>
+### 🗺️ Supported Storefronts
+
+AM-A2iD Region Checker currently supports **25 Apple Music storefronts**:
+
+| # | Storefront | Code |
+|---:|---|:---:|
+| 01 | 🇦🇪 UAE | `AE` |
+| 02 | 🇦🇺 Australia | `AU` |
+| 03 | 🇧🇷 Brazil | `BR` |
+| 04 | 🇨🇦 Canada | `CA` |
+| 05 | 🇨🇳 China | `CN` |
+| 06 | 🇫🇷 France | `FR` |
+| 07 | 🇩🇪 Germany | `DE` |
+| 08 | 🇭🇰 Hong Kong | `HK` |
+| 09 | 🇮🇳 India | `IN` |
+| 10 | 🇮🇩 Indonesia | `ID` |
+| 11 | 🇮🇹 Italy | `IT` |
+| 12 | 🇯🇵 Japan | `JP` |
+| 13 | 🇲🇽 Mexico | `MX` |
+| 14 | 🇳🇿 New Zealand | `NZ` |
+| 15 | 🇵🇭 Philippines | `PH` |
+| 16 | 🇷🇺 Russia | `RU` |
+| 17 | 🇸🇦 Saudi Arabia | `SA` |
+| 18 | 🇸🇬 Singapore | `SG` |
+| 19 | 🇰🇷 South Korea | `KR` |
+| 20 | 🇪🇸 Spain | `ES` |
+| 21 | 🇹🇼 Taiwan | `TW` |
+| 22 | 🇹🇭 Thailand | `TH` |
+| 23 | 🇹🇷 Turkey | `TR` |
+| 24 | 🇬🇧 United Kingdom | `GB` |
+| 25 | 🇺🇸 United States | `US` |
+
+> Storefront availability is checked through Apple's catalog API.
 
 <a id="now-playing"></a>
 ### 💽 Now Playing
 
 A compact Now Playing indicator helps identify the current Apple Music item.
 
-It includes an Inspect action for the current item when the necessary page information is available.
+- It includes an Inspect action for the current item when the necessary page information is available.
 
 <a id="diagnostics-and-cache"></a>
 ### 🔬 Diagnostics and Cache
 
 Built-in tools help with troubleshooting and collecting technical information.
 
-Available Tampermonkey menu commands:
+**Available Tampermonkey menu commands:**
 
-- Clear A2iD Cache
-- Copy A2iD Diagnostics
+- `Clear A2iD Cache`
+- `Copy A2iD Diagnostics`
 
-Always review diagnostic output for private information before sharing it.
+> Always review diagnostic output for private information before sharing it.
 
 <a id="requirements"></a>
 ## 📋 Requirements
 
-Before installing A2iD, you need:
+Before installing AM-A2iD, you need:
 
 1. A supported Firefox browser.
 2. Tampermonkey installed and enabled.
 3. Access to Apple Music Web.
 4. An internet connection.
 
-Some features also depend on Apple's account access, session information and the availability of specific catalog or playback data.
+> Some features also depend on Apple's account access, session information and the availability of specific catalog or playback data.
 
 <a id="installation"></a>
 ## 📦 Installation
@@ -198,7 +234,7 @@ Some features also depend on Apple's account access, session information and the
 1. Install and enable [Tampermonkey](https://www.tampermonkey.net/) in Firefox.
 2. Open the current A2iD userscript:
 
-   **[Install A2iD Quality Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/AM-A2iD/main/A2iD-Script.v2.9.16.js)**
+   **[Install AM-A2iD Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/AM-A2iD/main/A2iD-Script.v2.9.16.js)**
 
 3. Follow the userscript installation prompt.
 4. Open or reload [Apple Music](https://music.apple.com/).
@@ -226,7 +262,7 @@ After installation:
 5. Select the inspection section you need.
 6. Use the available copy, download, export or inspection actions.
 
-The information shown depends on the content type and data Apple makes available to the page.
+> The information shown depends on the content type and data Apple makes available to the page.
 
 ### Available inspection areas
 
@@ -244,13 +280,13 @@ The information shown depends on the content type and data Apple makes available
 <a id="understanding-quality-information"></a>
 ## 🐾 Understanding Quality Information
 
-A2iD distinguishes between verified playback information and catalog-level quality availability.
+AM-A2iD distinguishes between verified playback information and catalog-level quality availability.
 
 ### Verified information
 
 When the required playback information is available, A2iD can report exact ALAC bit-depth and sample-rate pairs.
 
-Verified stream information takes priority over catalog fallback information.
+- Verified stream information takes priority over catalog fallback information.
 
 ### Catalog fallback
 
@@ -263,9 +299,9 @@ Introduced in v2.9.15 and retained in v2.9.16:
 | Hi-Res Lossless | `[24B-192kHz]` |
 | Lossless-only | `[24B-48kHz]` |
 
-These values describe catalog availability. They must not be interpreted as measurements of the exact delivered stream.
+- These values describe catalog availability. They must not be interpreted as measurements of the exact delivered stream.
 
-For playlists containing multiple quality tiers, mixed-tier information is retained and the available maximum tier is shown.
+- For playlists containing multiple quality tiers, mixed-tier information is retained and the available maximum tier is shown.
 
 <a id="subscription-and-data-access"></a>
 ## 💎 Subscription and Data Access
@@ -276,7 +312,7 @@ Feature availability depends on Apple's account access, session data, storefront
 - Lyrics retrieval and subscriber-dependent playback inspection require the relevant access.
 - Regional checks, detailed credits and advanced media information depend on Apple's returned data.
 
-These are general access expectations, not guarantees that every item or field will be available.
+> These are general access expectations, not guarantees that every item or field will be available.
 
 <a id="compatibility"></a>
 ## 📱 Compatibility
@@ -287,7 +323,7 @@ These are general access expectations, not guarantees that every item or field w
 | Desktop Firefox | `Additional` |
 | Tampermonkey | `Required` |
 
-Behaviour may vary depending on:
+**Behaviour may vary depending on:**
 
 - Browser and userscript manager versions.
 - Device resources.
@@ -298,7 +334,7 @@ Behaviour may vary depending on:
 <a id="limitations"></a>
 ## 🎲 Limitations
 
-- A2iD is an inspection userscript, not a standalone music player.
+- AM-A2iD is an inspection userscript, not a standalone music player.
 - It does not decrypt protected Apple Music audio.
 - It does not guarantee playback compatibility for every codec or media format.
 - Catalog quality labels do not necessarily represent the exact delivered stream.
@@ -313,7 +349,7 @@ Behaviour may vary depending on:
 
 | Problem | What to check |
 |---|---|
-| A2iD does not appear | Confirm Tampermonkey is enabled for Apple Music. |
+| A2iD - Button does not appear | Confirm Tampermonkey is enabled for Apple Music. |
 | Information is missing | Check whether Apple supplies the required data. |
 | Quality information is incomplete | Check playback availability and whether exact stream information can be verified. |
 | Lyrics are unavailable | Check content availability and account access. |
@@ -322,7 +358,7 @@ Behaviour may vary depending on:
 
 When investigating a problem:
 
-1. Confirm that A2iD is enabled.
+1. Confirm that AM-A2iD Script is enabled.
 2. Reload Apple Music.
 3. Check whether the issue affects one item or multiple items.
 4. Use **Copy A2iD Diagnostics** if needed.
@@ -331,7 +367,7 @@ When investigating a problem:
 <a id="reporting-issues"></a>
 ## 🧶 Reporting Issues
 
-If you encounter a reproducible bug, please provide:
+**If you encounter a reproducible bug, please provide:**
 
 - A2iD version.
 - Firefox version.
@@ -343,7 +379,7 @@ If you encounter a reproducible bug, please provide:
 
 **- [Open an issue](https://github.com/afijulL/AM-A2iD/issues)**
 
-Clear reproduction steps and relevant diagnostic information make problems easier to investigate.
+> Clear reproduction steps and relevant diagnostic information make problems easier to investigate.
 
 <a id="version-history"></a>
 ## 🍫 Version History
@@ -394,4 +430,4 @@ AM-A2iD/
 <a id="disclaimer"></a>
 ## 📝 Disclaimer
 
-- A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.
+**- A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.**

@@ -2,7 +2,7 @@
 
 <a id="readme"></a>
 <a href="#readme">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" width="110" alt="Apple Music">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" width="220" alt="Apple Music">
 </a>
 
 <h1>AM-A2iD</h1>

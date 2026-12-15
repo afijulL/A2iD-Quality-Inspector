@@ -25,11 +25,11 @@
 
 ---
 
-A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
+_A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web._
 
-It brings music quality inspection, artwork information, lyrics tools, metadata, credits and regional availability checks into one interface.
+- It brings music quality inspection, artwork information, lyrics tools, metadata, credits and regional availability checks into one interface.
 
-The project is designed with Firefox for Android as its primary browser target, while also supporting Desktop Firefox.
+- The project is designed with Firefox for Android as its primary browser target, while also supporting Desktop Firefox.
 
 > A2iD is an inspection tool, not a standalone music player or an audio decryption utility.
 

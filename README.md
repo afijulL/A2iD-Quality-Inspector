@@ -4,8 +4,6 @@
 
 <h1 align="center">AM-A2iD<br><sub><sub>Inspect beyond Apple Music Playback.</sub></sub></h1>
 
-</p>
-
 <p align="center">
   <a href="https://github.com/afijulL/AM-A2iD">
     <img src="https://img.shields.io/badge/version-2.9.16-blue?style=flat-square" alt="Version 2.9.16">

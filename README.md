@@ -2,8 +2,7 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" alt="Apple Music" width="180">
 </p>
 
-<h1 align="center">A2iD Quality Inspector</h1>
-<strong>Inspect Apple Music beyond playback.</strong><br>
+<h1 align="center">AM-A2iD<br><sub><sub>Inspect beyond Apple Music Playback.</sub></sub></h1>
   
 <p align="center">
 </p>

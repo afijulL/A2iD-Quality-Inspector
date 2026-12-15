@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.15.js">
-    <img src="https://img.shields.io/badge/INSTALL-v2.9.15-19C7D8?style=for-the-badge&logo=tampermonkey&logoColor=white" alt="Install v2.9.15">
+  <a href="https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js">
+    <img src="https://img.shields.io/badge/INSTALL-v2.9.16-19C7D8?style=for-the-badge&logo=tampermonkey&logoColor=white" alt="Install v2.9.16">
   </a>
   <img src="https://img.shields.io/badge/PLATFORM-Apple%20Music-6477E8?style=for-the-badge&logo=applemusic&logoColor=white" alt="Apple Music">
   <img src="https://img.shields.io/badge/BROWSER-Firefox-8B75E8?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox">
@@ -21,7 +21,7 @@
   &nbsp;·&nbsp;
   <a href="https://t.me/theA2id">Telegram</a>
   &nbsp;·&nbsp;
-  <a href="mailto:a2id.code@gmail.com">Contact</a>
+  <a href="mailto:extraforuse@gmail.com">Contact</a>
 </p>
 
 ---
@@ -34,7 +34,7 @@ Built with an Android Firefox-first focus, while also targeting Desktop Firefox.
 
 | Project | Details |
 |---|---|
-| Version | `2.9.15` |
+| Version | `2.9.16` |
 | Target | [music.apple.com](https://music.apple.com/) |
 | Userscript manager | Tampermonkey |
 | Main browsers | Firefox Android · Desktop Firefox |
@@ -57,21 +57,22 @@ Built with an Android Firefox-first focus, while also targeting Desktop Firefox.
 - [Troubleshooting](#troubleshooting)
 - [Reporting an Issue](#reporting-an-issue)
 - [Project Files](#project-files)
+- [Changelog](CHANGELOG.md)
 
 ---
 
 ## Get Started
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.15.js">
-    <img src="https://img.shields.io/badge/GET_A2iD-v2.9.15-16BFD0?style=for-the-badge&logo=applemusic&logoColor=white" alt="Install A2iD">
+  <a href="https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js">
+    <img src="https://img.shields.io/badge/GET_A2iD-v2.9.16-16BFD0?style=for-the-badge&logo=applemusic&logoColor=white" alt="Install A2iD">
   </a>
 </p>
 
 ### Install with Tampermonkey
 
 1. Install and enable **Tampermonkey** in a supported Firefox browser.
-2. Open the [A2iD v2.9.15 userscript](https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.15.js).
+2. Open the [A2iD v2.9.16 userscript](https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js).
 3. Follow Tampermonkey's installation prompt.
 4. Open or reload [Apple Music](https://music.apple.com/).
 
@@ -79,7 +80,7 @@ If the installation prompt does not appear, use the manual method below.
 
 ### Manual installation
 
-1. Open the [userscript source](A2iD-Quality.Inspector.v2.9.15.js).
+1. Open the [userscript source](A2iD-Quality.Inspector.v2.9.16.js).
 2. Copy the complete source.
 3. Open the Tampermonkey dashboard and create a new script.
 4. Replace the editor contents with the copied source.
@@ -254,7 +255,7 @@ Please keep these points in mind when interpreting the results:
 - Animated artwork is available only when Apple supplies motion assets.
 - Regional availability and credits depend on Apple's API responses and may be incomplete or unknown.
 
-### v2.9.15 quality fallback
+### v2.9.16 quality fallback
 
 When an exact ALAC bit-depth/sample-rate pair cannot be verified, `Copy Specs` can use Apple's catalog `audioVariants` or quality badges as an availability fallback.
 
@@ -294,8 +295,11 @@ Use the project channels below to get in touch.
 
 | File | Purpose |
 |---|---|
-| `A2iD-Quality.Inspector.v2.9.15.js` | Main userscript |
+| `A2iD-Quality.Inspector.v2.9.16.js` | Main userscript |
 | `CHANGELOG.md` | Version history |
+| `docs/BRANDING-ASSETS.md` | Branding asset notes |
+| `docs/REPOSITORY-SETUP.md` | Repository setup notes for maintainers |
+| `.github/workflows/validate-userscript.yml` | Basic JavaScript syntax check on GitHub |
 | `assets/a2id-readme-banner.png` | README banner |
 | `assets/a2id-avatar.png` | Square A2iD avatar |
 
@@ -305,7 +309,7 @@ Use the project channels below to get in touch.
 
 - [GitHub Repository](https://github.com/afijulL/A2iD-Quality-Inspector) ✨
 - [Telegram](https://t.me/theA2id)
-- [Email](mailto:a2id.code@gmail.com)
+- [Email](mailto:extraforuse@gmail.com)
 
 ---
 

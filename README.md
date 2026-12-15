@@ -418,9 +418,10 @@ AM-A2iD/
 
 **A2iD**
 
-**[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
-
+- Feedback and fresh perspectives are always appreciated.
 - Got an idea? Drop it in—we're all ears.
+
+**[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
 
 > For questions, bug reports and project-related discussions, use the contact links above.
 

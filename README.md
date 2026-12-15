@@ -5,6 +5,7 @@
 <h1 align="center">AM-A2iD<br><sub><sub>Inspect beyond Apple Music Playback.</sub></sub></h1>
   
 <p align="center">
+  🎵 Explore · Inspect · Understand
 </p>
 
 <p align="center">
@@ -57,6 +58,7 @@ The project is designed with Firefox for Android as its primary browser target, 
 - [🧬 Maintainer](#maintainer)
 - [📝 Disclaimer](#disclaimer)
 
+<a id="overview"></a>
 ## 🎡 Overview
 
 | Information | Details |
@@ -70,8 +72,10 @@ The project is designed with Firefox for Android as its primary browser target, 
 | Project type | Browser userscript |
 | Interface language | English |
 
+<a id="features"></a>
 ## ✨ Features
 
+<a id="quality-inspector"></a>
 ### 🎑 Quality Inspector
 
 Explore the audio quality information available for Apple Music tracks and playlists.
@@ -86,6 +90,7 @@ Explore the audio quality information available for Apple Music tracks and playl
 - Copy List for playlist information.
 - HLS/ALAC stream inspection when the required playback data is available.
 
+<a id="artwork-inspector"></a>
 ### 🫧 Artwork Inspector
 
 Inspect artwork information and available media assets.
@@ -99,7 +104,8 @@ Inspect artwork information and available media assets.
 
 Animated artwork and media processing depend on the assets and data provided by Apple.
 
-### Lyrics Inspector
+<a id="lyrics-inspector"></a>
+### ☁️ Lyrics Inspector
 
 Work with different lyrics formats and their available timing information.
 
@@ -117,7 +123,8 @@ Work with different lyrics formats and their available timing information.
 
 The availability and completeness of lyrics depend on the content supplied by Apple.
 
-### Metadata and Credits
+<a id="metadata-and-credits"></a>
+### 🍡 Metadata and Credits
 
 Inspect catalog information associated with supported Apple Music content.
 
@@ -131,7 +138,8 @@ Inspect catalog information associated with supported Apple Music content.
 - Credits and contributors.
 - TXT, JSON and ZIP exports.
 
-### Region Checker
+<a id="region-checker"></a>
+### 🧧 Region Checker
 
 Check content availability across **25 configured Apple Music storefronts**.
 
@@ -144,13 +152,15 @@ The checker can report:
 
 Regional quality information is also displayed when returned by Apple.
 
-### Now Playing
+<a id="now-playing"></a>
+### 💽 Now Playing
 
 A compact Now Playing indicator helps identify the current Apple Music item.
 
 It includes an Inspect action for the current item when the necessary page information is available.
 
-### Diagnostics and Cache
+<a id="diagnostics-and-cache"></a>
+### 🔬 Diagnostics and Cache
 
 Built-in tools help with troubleshooting and collecting technical information.
 
@@ -161,6 +171,7 @@ Available Tampermonkey menu commands:
 
 Always review diagnostic output for private information before sharing it.
 
+<a id="requirements"></a>
 ## 📋 Requirements
 
 Before installing A2iD, you need:
@@ -172,6 +183,7 @@ Before installing A2iD, you need:
 
 Some features also depend on Apple's account access, session information and the availability of specific catalog or playback data.
 
+<a id="installation"></a>
 ## 📦 Installation
 
 ### Method 1 — Direct installation
@@ -195,7 +207,8 @@ Some features also depend on Apple's account access, session information and the
 6. Save the script.
 7. Reload Apple Music.
 
-## How to Use
+<a id="how-to-use"></a>
+## 🪀 How to Use
 
 After installation:
 
@@ -221,6 +234,7 @@ The information shown depends on the content type and data Apple makes available
 | Now Playing | Current item inspection |
 | Diagnostics | Troubleshooting and cache tools |
 
+<a id="understanding-quality-information"></a>
 ## 🐾 Understanding Quality Information
 
 A2iD distinguishes between verified playback information and catalog-level quality availability.
@@ -246,6 +260,7 @@ These values describe catalog availability. They must not be interpreted as meas
 
 For playlists containing multiple quality tiers, mixed-tier information is retained and the available maximum tier is shown.
 
+<a id="subscription-and-data-access"></a>
 ## 💎 Subscription and Data Access
 
 Feature availability depends on Apple's account access, session data, storefront and content responses.
@@ -256,6 +271,7 @@ Feature availability depends on Apple's account access, session data, storefront
 
 These are general access expectations, not guarantees that every item or field will be available.
 
+<a id="compatibility"></a>
 ## 📱 Compatibility
 
 | Environment | Priority |
@@ -272,6 +288,7 @@ Behaviour may vary depending on:
 - Account and subscription access.
 - Storefront and content availability.
 
+<a id="limitations"></a>
 ## 🎲 Limitations
 
 - A2iD is an inspection userscript, not a standalone music player.
@@ -284,6 +301,7 @@ Behaviour may vary depending on:
 - Regional availability and credits may be incomplete or unknown.
 - Features may change or stop working if Apple changes its website or data responses.
 
+<a id="troubleshooting"></a>
 ## 🛠️ Troubleshooting
 
 | Problem | What to check |
@@ -303,7 +321,8 @@ When investigating a problem:
 4. Use **Copy A2iD Diagnostics** if needed.
 5. Review diagnostic output for private information before sharing it.
 
-## Reporting Issues
+<a id="reporting-issues"></a>
+## 🧶 Reporting Issues
 
 If you encounter a reproducible bug, please provide:
 
@@ -319,7 +338,8 @@ If you encounter a reproducible bug, please provide:
 
 Clear reproduction steps and relevant diagnostic information make problems easier to investigate.
 
-## Version History
+<a id="version-history"></a>
+## 🍫 Version History
 
 | Version | Description |
 |---|---|
@@ -328,7 +348,8 @@ Clear reproduction steps and relevant diagnostic information make problems easie
 
 For detailed release changes, see the **[CHANGELOG](CHANGELOG.md)**.
 
-## Repository Structure
+<a id="repository-structure"></a>
+## 🎍 Repository Structure
 
 ```text
 A2iD-Quality-Inspector/
@@ -346,24 +367,27 @@ A2iD-Quality-Inspector/
 │   └── REPOSITORY-SETUP.md
 │
 └── .github/
-```
 
 The root directory contains the current userscript. Previous versions are retained in the archive.
 
-## 🧬 Maintainer
+<a id="maintainer"></a>
 
-**A2iD**
+🧬 Maintainer
 
-**[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)**
- 🫧
+A2iD
 
-> For questions, bug reports and project-related discussions, use the contact links above.
+"Telegram" (https://t.me/theA2iD) 💤 | "GitHub" (https://github.com/afijulL) 🎑 | "Email" (mailto:a2id.code@gmail.com) 🫧
 
-## Disclaimer
+«For questions, bug reports and project-related discussions, use the contact links above.»
 
-A2iD Quality Inspector is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by Apple Inc.
+<a id="license"></a>
 
-`Apple and Apple Music are trademarks of Apple Inc.`
+📜 License
 
-> No licence file is currently included in this repository.
+No licence has been assigned to this repository. Unless a licence is added, the project remains protected by applicable copyright laws, and reuse, redistribution or modification is not automatically permitted.
 
+<a id="disclaimer"></a>
+
+📝 Disclaimer
+
+A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.

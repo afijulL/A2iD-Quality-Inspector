@@ -225,14 +225,14 @@ The information shown depends on the content type and data Apple makes available
 
 | Section | Main purpose |
 |---|---|
-| Quality | `Audio quality and available stream information` |
-| Artwork | `Static and animated artwork information` |
-| Lyrics | `Lyrics formats, timing and exports` |
-| Metadata | `Catalog information and identifiers` |
-| Credits | `Contributors and credit information` |
-| Region Checker | `Storefront availability` |
-| Now Playing | `Current item inspection` |
-| Diagnostics | `Troubleshooting and cache tools` |
+| Quality | Audio quality and available stream information |
+| Artwork | Static and animated artwork information |
+| Lyrics | Lyrics formats, timing and exports |
+| Metadata | Catalog information and identifiers |
+| Credits | Contributors and credit information |
+| Region Checker | Storefront availability |
+| Now Playing | Current item inspection |
+| Diagnostics | Troubleshooting and cache tools |
 
 <a id="understanding-quality-information"></a>
 ## 🐾 Understanding Quality Information

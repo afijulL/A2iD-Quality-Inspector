@@ -1,9 +1,9 @@
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" alt="Apple Music" width="180">
 
-<h1 align="center">AM-A2iD<br><sub><sub>Inspect beyond Apple Music Playback.</sub></sub></h1>
+<h1 align="center">AM-A2iD<br></h1>
 
-<p align="center">
+ align="center">
   <a href="https://github.com/afijulL/AM-A2iD">
     <img src="https://img.shields.io/badge/version-2.9.16-blue?style=for-the-badge" alt="Version 2.9.16">
   </a>

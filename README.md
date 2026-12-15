@@ -21,7 +21,7 @@
   &nbsp;·&nbsp;
   <a href="https://t.me/theA2id">Telegram</a>
   &nbsp;·&nbsp;
-  <a href="mailto:extraforuse@gmail.com">Contact</a>
+  <a href="mailto:a2id.code@gmail.com">Contact</a>
 </p>
 
 ---

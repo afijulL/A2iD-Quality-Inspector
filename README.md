@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Inspect Apple Music beyond playback.</strong><br>
-  `Quality • Artwork • Lyrics • Metadata`
+  'Quality • Artwork • Lyrics • Metadata'
 </p>
 
 <p align="center">
@@ -309,7 +309,7 @@ Use the project channels below to get in touch.
 
 - [GitHub Repository](https://github.com/afijulL/A2iD-Quality-Inspector) ✨
 - [Telegram](https://t.me/theA2id)
-- [Email](mailto:extraforuse@gmail.com)
+- [Email](mailto:a2id.code@gmail.com)
 
 ---
 

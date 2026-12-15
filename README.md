@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/afijulL/A2iD-Quality-Inspector">
+  <a href="https://github.com/afijulL/AM-A2iD">
     <img src="https://img.shields.io/badge/version-2.9.16-blue?style=flat-square" alt="Version 2.9.16">
   </a>
   <img src="https://img.shields.io/badge/platform-Apple%20Music%20Web-black?style=flat-square" alt="Apple Music Web">
@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/afijulL/A2iD-Quality-Inspector/blob/main/CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/afijulL/A2iD-Quality-Inspector/issues">Report an issue</a> ·
-  <a href="https://github.com/afijulL/A2iD-Quality-Inspector">Repository</a>
+  <a href="https://github.com/afijulL/AM-A2iD/blob/main/CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/afijulL/AM-A2iD/issues">Report an issue</a> ·
+  <a href="https://github.com/afijulL/AM-A2iD">Repository</a>
 </p>
 
 ---
@@ -198,7 +198,7 @@ Some features also depend on Apple's account access, session information and the
 1. Install and enable [Tampermonkey](https://www.tampermonkey.net/) in Firefox.
 2. Open the current A2iD userscript:
 
-   **[Install A2iD Quality Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js)**
+   **[Install A2iD Quality Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/AM-A2iD/main/A2iD-Script.v2.9.16.js)**
 
 3. Follow the userscript installation prompt.
 4. Open or reload [Apple Music](https://music.apple.com/).
@@ -206,7 +206,7 @@ Some features also depend on Apple's account access, session information and the
 
 ### Method 2 — Manual installation
 
-1. Open the [v2.9.16 userscript source](A2iD-Quality.Inspector.v2.9.16.js).
+1. Open the [v2.9.16 userscript source](A2iD-Script.v2.9.16.js).
 2. Copy the complete source.
 3. Open the Tampermonkey dashboard.
 4. Create a new userscript.
@@ -341,7 +341,7 @@ If you encounter a reproducible bug, please provide:
 - Steps to reproduce the issue.
 - Relevant diagnostic output after checking it for private information.
 
-**- [Open an issue](https://github.com/afijulL/A2iD-Quality-Inspector/issues)**
+**- [Open an issue](https://github.com/afijulL/AM-A2iD/issues)**
 
 Clear reproduction steps and relevant diagnostic information make problems easier to investigate.
 
@@ -359,15 +359,15 @@ For detailed release changes, see the **[CHANGELOG](CHANGELOG.md)**.
 ## 🎍 Repository Structure
 
 ```text
-A2iD-Quality-Inspector/
+AM-A2iD/
 │
-├── A2iD-Quality.Inspector.v2.9.16.js
+├── A2iD-Script.v2.9.16.js
 ├── README.md
 ├── CHANGELOG.md
 │
 ├── archive/
 │   └── v2.9.15/
-│       └── A2iD-Quality.Inspector.v2.9.15.js
+│       └── A2iD-Script.v2.9.15.js
 │
 ├── docs/
 │   ├── BRANDING-ASSETS.md

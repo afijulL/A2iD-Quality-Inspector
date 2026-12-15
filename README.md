@@ -326,7 +326,7 @@ Clear reproduction steps and relevant diagnostic information make problems easie
 | Version | Description |
 |---|---|
 | `2.9.16` | Current release. Fixes playlist merge selection, adds Region Checker request timeouts, restricts intercepted HLS manifest parsing to HTTPS Apple media/CDN hosts, and corrects the diagnostics version. |
-| `[2.9.15](archive/v2.9.15/A2iD-Quality.Inspector.v2.9.15.js)` | Introduced catalog quality availability fallback for Copy Specs. Retained for reference and rollback. |
+| `2.9.15` | Introduced catalog quality availability fallback for Copy Specs. Retained for reference and rollback. |
 
 For detailed release changes, see the **[CHANGELOG](CHANGELOG.md)**.
 
@@ -359,18 +359,13 @@ The root directory contains the current userscript. Previous versions are retain
 **[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)**
  🫧
 
-For questions, bug reports and project-related discussions, use the contact links above.
+> For questions, bug reports and project-related discussions, use the contact links above.
 
 ## Disclaimer
 
 A2iD Quality Inspector is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by Apple Inc.
 
-Apple and Apple Music are trademarks of Apple Inc.
+`Apple and Apple Music are trademarks of Apple Inc.`
 
-No licence file is currently included in this repository.
+> No licence file is currently included in this repository.
 
----
-
-<p align="center">
-  <strong>Think. Build. Improve. Repeat.</strong>
-</p>

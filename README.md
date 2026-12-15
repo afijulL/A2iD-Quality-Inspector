@@ -36,8 +36,8 @@ The project is designed with Firefox for Android as its primary browser target, 
 
 ## Contents
 
-- [Overview](#overview)
-- [Features](#features)
+- 🎡 [Overview](#overview)
+- ✨ [Features](#features)
   - [Quality Inspector](#quality-inspector)
   - [Artwork Inspector](#artwork-inspector)
   - [Lyrics Inspector](#lyrics-inspector)
@@ -45,19 +45,19 @@ The project is designed with Firefox for Android as its primary browser target, 
   - [Region Checker](#region-checker)
   - [Now Playing](#now-playing)
   - [Diagnostics and Cache](#diagnostics-and-cache)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [How to Use](#how-to-use)
-- [Understanding Quality Information](#understanding-quality-information)
-- [Subscription and Data Access](#subscription-and-data-access)
-- [Compatibility](#compatibility)
-- [Limitations](#limitations)
-- [Troubleshooting](#troubleshooting)
-- [Reporting Issues](#reporting-issues)
-- [Version History](#version-history)
-- [Repository Structure](#repository-structure)
-- [Maintainer](#maintainer)
-- [Disclaimer](#disclaimer)
+- 📋 [Requirements](#requirements)
+- 📦 [Installation](#installation)
+- 🫧 [How to Use](#how-to-use)
+- 🐾 [Understanding Quality Information](#understanding-quality-information)
+- 🍡 [Subscription and Data Access](#subscription-and-data-access)
+- 🎑 [Compatibility](#compatibility)
+- 🌀 [Limitations](#limitations)
+- 🛠️ [Troubleshooting](#troubleshooting)
+- 🍫 [Reporting Issues](#reporting-issues)
+- 🪸 [Version History](#version-history)
+- 🪀 [Repository Structure](#repository-structure)
+- 🍥 [Maintainer](#maintainer)
+- 📝 [Disclaimer](#disclaimer)
 
 ## Overview
 

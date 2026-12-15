@@ -1,46 +1,27 @@
-# A2iD Quality Inspector — Repository Notes
+# Repository Setup
 
-## Project
+Repository: `A2iD-Quality-Inspector`
 
-- Repository: `A2iD-Quality-Inspector`
-- Maintainer: `A2iD`
-- Current documented userscript: `v2.9.16`
-- Primary browser target: Firefox for Android
-- Additional target: Desktop Firefox
-- Userscript manager: Tampermonkey
+## Root structure
 
-## Repository structure
-
-- `README.md` — project overview, features, installation, compatibility, and limitations.
+- `README.md` — project overview, installation, features and limitations.
 - `A2iD-Quality.Inspector.v2.9.16.js` — current userscript.
-- `A2iD-Quality.Inspector.v2.9.15.js` — previous version retained for reference/rollback.
 - `CHANGELOG.md` — version history.
-- `docs/BRANDING-ASSETS.md` — branding asset notes.
-- `assets/` — A2iD branding assets.
+- `archive/v2.9.15/` — previous userscript version.
+- `docs/` — project documentation.
 - `.github/workflows/` — automated JavaScript syntax validation.
 - `.gitignore` — generated-file exclusions.
 
-## Installation source
-
-Current raw userscript URL:
+## Current installation URL
 
 https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js
 
-The userscript does not currently declare `@updateURL` or `@downloadURL` metadata. Do not advertise automatic update detection unless an update mechanism is separately implemented and tested.
+## Version archive
 
-## Maintainer contact
+Previous versions are retained under `archive/` for reference and rollback. The root directory should contain the current release only.
 
-- GitHub: https://github.com/afijulL
-- Telegram: https://t.me/theA2iD
-- Email: a2id.code@gmail.com
+## Update mechanism
 
-## Publishing checklist
+The userscript does not currently declare `@updateURL` or `@downloadURL`. Do not advertise automatic update detection unless an update mechanism is separately implemented and tested.
 
-1. Verify the intended version and userscript file.
-2. Run `node --check` against the userscript.
-3. Run `git diff --check`.
-4. Review the staged file list before committing.
-5. Confirm the README version, install URL, and changelog agree.
-6. Keep the previous stable userscript available for rollback.
-
-No licence file is included. Do not imply that the project grants general reuse or redistribution permissions.
+No licence file is included in this repository.

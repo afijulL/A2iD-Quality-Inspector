@@ -1,28 +1,46 @@
-A2iD Quality Inspector v2.9.16 — Repository Setup
+# A2iD Quality Inspector — Repository Notes
 
-Suggested repository name:
-A2iD-Quality-Inspector
+## Project
 
-Suggested description:
-Tampermonkey userscript for Apple Music quality inspection, artwork, lyrics, metadata, credits and regional availability.
+- Repository: `A2iD-Quality-Inspector`
+- Maintainer: `A2iD`
+- Current documented userscript: `v2.9.16`
+- Primary browser target: Firefox for Android
+- Additional target: Desktop Firefox
+- Userscript manager: Tampermonkey
 
-Suggested visibility:
-Public, if you want anyone to inspect and install the userscript.
+## Repository structure
 
-Upload the CONTENTS of the release ZIP root folder to the repository root (not the outer ZIP folder).
+- `README.md` — project overview, features, installation, compatibility, and limitations.
+- `A2iD-Quality.Inspector.v2.9.16.js` — current userscript.
+- `A2iD-Quality.Inspector.v2.9.15.js` — previous version retained for reference/rollback.
+- `CHANGELOG.md` — version history.
+- `docs/BRANDING-ASSETS.md` — branding asset notes.
+- `assets/` — A2iD branding assets.
+- `.github/workflows/` — automated JavaScript syntax validation.
+- `.gitignore` — generated-file exclusions.
 
-Files:
-- README.md — project page, features, installation and limitations
-- A2iD-Quality.Inspector.v2.9.16.js — v2.9.16 userscript
-- CHANGELOG.md — version notes
-- docs/BRANDING-ASSETS.md — notes about repository branding assets
-- assets/ — README banner and repository avatar
-- .github/workflows/ — automatic JavaScript syntax check on pushes and pull requests
-- .gitignore — generated-file exclusions
+## Installation source
 
-After creating the repository under the GitHub account `afijulL` with the name `A2iD-Quality-Inspector`, the Raw userscript URL will be:
+Current raw userscript URL:
+
 https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js
 
-The userscript does not currently declare @updateURL or @downloadURL metadata. This package does not promise automatic update detection. Decide and test an update mechanism separately before advertising automatic updates.
+The userscript does not currently declare `@updateURL` or `@downloadURL` metadata. Do not advertise automatic update detection unless an update mechanism is separately implemented and tested.
 
-Before publishing, confirm the repository owner/name and decide whether to add an open-source licence. No licence file is included in this package.
+## Maintainer contact
+
+- GitHub: https://github.com/afijulL
+- Telegram: https://t.me/theA2iD
+- Email: a2id.code@gmail.com
+
+## Publishing checklist
+
+1. Verify the intended version and userscript file.
+2. Run `node --check` against the userscript.
+3. Run `git diff --check`.
+4. Review the staged file list before committing.
+5. Confirm the README version, install URL, and changelog agree.
+6. Keep the previous stable userscript available for rollback.
+
+No licence file is included. Do not imply that the project grants general reuse or redistribution permissions.

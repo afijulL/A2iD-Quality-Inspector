@@ -1,10 +1,16 @@
 <p align="center">
-  <img src="assets/a2id-readme-banner.png" alt="A2iD — Quality Inspector" width="100%">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Apple_Music_Logo_%282026%29.svg" alt="Apple Music logo" width="220">
 </p>
 
 <p align="center">
+  <img src="assets/a2id-readme-banner.png" alt="A2iD Quality Inspector banner" width="100%">
+</p>
+
+<h1 align="center">A2iD Quality Inspector</h1>
+
+<p align="center">
   <strong>Inspect Apple Music beyond playback.</strong><br>
-  'Quality • Artwork • Lyrics • Metadata'
+  Quality · Artwork · Lyrics · Metadata
 </p>
 
 <p align="center">
@@ -18,30 +24,15 @@
 
 <p align="center">
   <a href="https://github.com/afijulL/A2iD-Quality-Inspector">Repository</a>
-  &nbsp;·&nbsp;
-  <a href="https://t.me/theA2id">Telegram</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:a2id.code@gmail.com">Contact</a>
+  · <a href="https://t.me/theA2iD">Telegram</a>
+  · <a href="mailto:a2id.code@gmail.com">Contact</a>
 </p>
 
 ---
 
-## Overview
-
-**A2iD Quality Inspector** is a Tampermonkey userscript for Apple Music on the web. It brings useful inspection and export tools into one compact interface, helping you explore catalog quality, artwork, lyrics, metadata, credits and regional availability.
-
-Built with an Android Firefox-first focus, while also targeting Desktop Firefox.
-
-| Project | Details |
-|---|---|
-| Version | `2.9.16` |
-| Target | [music.apple.com](https://music.apple.com/) |
-| Userscript manager | Tampermonkey |
-| Main browsers | Firefox Android · Desktop Firefox |
-| Maintainer | `A2iD` |
-
 ## Contents
 
+- [Overview](#overview)
 - [Get Started](#get-started)
 - [Features](#features)
   - [Quality Inspector](#1-quality-inspector)
@@ -57,17 +48,26 @@ Built with an Android Firefox-first focus, while also targeting Desktop Firefox.
 - [Troubleshooting](#troubleshooting)
 - [Reporting an Issue](#reporting-an-issue)
 - [Project Files](#project-files)
-- [Changelog](CHANGELOG.md)
+- [Maintainer](#maintainer)
+- [Disclaimer](#disclaimer)
 
 ---
 
-## Get Started
+## Overview
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js">
-    <img src="https://img.shields.io/badge/GET_A2iD-v2.9.16-16BFD0?style=for-the-badge&logo=applemusic&logoColor=white" alt="Install A2iD">
-  </a>
-</p>
+**A2iD Quality Inspector** is a Tampermonkey userscript for Apple Music on the web. It brings inspection and export tools into one compact interface, helping you explore catalog quality, artwork, lyrics, metadata, credits, and regional availability.
+
+Built with an **Android Firefox-first** focus, while also targeting Desktop Firefox.
+
+| Project | Details |
+|---|---|
+| Version | `2.9.16` |
+| Target | [Apple Music Web](https://music.apple.com/) |
+| Userscript manager | Tampermonkey |
+| Main browsers | Firefox Android · Desktop Firefox |
+| Maintainer | `A2iD` |
+
+## Get Started
 
 ### Install with Tampermonkey
 
@@ -86,15 +86,13 @@ If the installation prompt does not appear, use the manual method below.
 4. Replace the editor contents with the copied source.
 5. Save the script and reload Apple Music.
 
----
-
 ## Features
 
 A2iD organizes its main tools into four tabs, with additional inspection and troubleshooting utilities.
 
 ### 1. Quality Inspector
 
-Explore Apple Music's available quality information for albums, tracks and playlists.
+Explore Apple Music's available quality information for albums, tracks, and playlists.
 
 **Quality categories**
 - Hi-Res Lossless
@@ -105,7 +103,7 @@ Explore Apple Music's available quality information for albums, tracks and playl
 
 **Technical information**
 - Available audio codecs and variants.
-- Sample rate, bit depth and channel information when verifiable.
+- Sample rate, bit depth, and channel information when verifiable.
 - Bitrate or other stream information only when the relevant data is available.
 - Video resolution where applicable.
 - Catalog quality availability and maximum advertised tier.
@@ -135,7 +133,7 @@ Inspect available artwork and retrieve supported image or motion assets.
 - Copy animated artwork `M3U8` URL.
 - Processing for supported fragmented MP4 files to improve seeking and duration handling.
 
-Artwork availability, resolution and motion assets depend on Apple's content responses.
+Artwork availability, resolution, and motion assets depend on Apple's content responses.
 
 ### 3. Lyrics Inspector
 
@@ -154,7 +152,7 @@ View and export lyrics in the formats and structures Apple makes available.
 - `Load Lyrics Anyway` option.
 - Salt Player-oriented formatting.
 
-Lyrics retrieval requires the relevant Apple subscriber access. Advanced timing, translations and transliterations depend on the data returned for each item.
+Lyrics retrieval requires the relevant Apple subscriber access. Advanced timing, translations, and transliterations depend on the data returned for each item.
 
 ### 4. Metadata & Credits
 
@@ -168,7 +166,7 @@ Inspect information associated with supported Apple Music content.
 
 **Available information may include**
 - Catalog identifiers and storefront.
-- Track, album and artist information.
+- Track, album, and artist information.
 - Release date and record label.
 - Track counts and duration.
 - ISRC and UPC information where supplied.
@@ -207,9 +205,7 @@ Tampermonkey menu commands:
 - `Clear A2iD Cache`
 - `Copy A2iD Diagnostics`
 
-The diagnostic report can include token availability states, Lyrics/Credits/Motion status and recent internal events. Review the report before sharing it; it may contain page or session-related information.
-
----
+The diagnostic report can include token availability states, Lyrics/Credits/Motion status, and recent internal events. Review the report before sharing it; it may contain page or session-related information.
 
 ## Subscription Guide
 
@@ -219,11 +215,9 @@ The following indicators describe the expected access path. They are not a guara
 |---|---|---|
 | 🟢 **No active subscription required** | Public/catalog information or available assets | Catalog quality labels, basic metadata, static artwork |
 | 🔴 **Active Apple Music subscription required** | Subscriber playback access | Lyrics retrieval and subscriber-dependent playback inspection |
-| 🟣 **Conditional / Apple-data dependent** | Depends on tokens, storefronts, endpoints or content | Regional checks, detailed credits, advanced lyrics data, motion artwork |
+| 🟣 **Conditional / Apple-data dependent** | Depends on tokens, storefronts, endpoints, or content | Regional checks, detailed credits, advanced lyrics data, motion artwork |
 
 Some features may also require developer authentication or specific Apple session data.
-
----
 
 ## Compatibility
 
@@ -236,11 +230,9 @@ A2iD is designed with **Firefox on Android as the primary focus**, while also ta
 | Additional target | `Desktop Firefox` |
 | Userscript manager | `Tampermonkey` |
 
-Actual behaviour can vary with browser and userscript-manager versions, device resources, Apple Music website changes, account access, storefront and available content.
+Actual behaviour can vary with browser and userscript-manager versions, device resources, Apple Music website changes, account access, storefront, and available content.
 
 The project does not claim that every feature has been live-tested on every device or account.
-
----
 
 ## Accuracy and Limitations
 
@@ -251,7 +243,7 @@ Please keep these points in mind when interpreting the results:
 - It does not guarantee that every codec or media format can be played on every device.
 - Catalog quality labels describe advertised availability, not necessarily the exact delivered stream.
 - Exact bit-depth and sample-rate reporting requires verifiable playback stream information.
-- Lyrics, translations, transliterations and detailed timing depend on Apple's supplied data and access.
+- Lyrics, translations, transliterations, and detailed timing depend on Apple's supplied data and access.
 - Animated artwork is available only when Apple supplies motion assets.
 - Regional availability and credits depend on Apple's API responses and may be incomplete or unknown.
 
@@ -265,8 +257,6 @@ When an exact ALAC bit-depth/sample-rate pair cannot be verified, `Copy Specs` c
 - Mixed-tier playlists remain identified as mixed and show the available maximum tier.
 
 These fallback values represent catalog availability; they are not measurements of the exact stream being delivered.
-
----
 
 ## Troubleshooting
 
@@ -287,9 +277,7 @@ When reporting a reproducible problem, include:
 - Steps to reproduce the issue.
 - Relevant diagnostic output after checking it for private information.
 
-Use the project channels below to get in touch.
-
----
+You can report issues through the [GitHub Issues page](https://github.com/afijulL/A2iD-Quality-Inspector/issues).
 
 ## Project Files
 
@@ -300,26 +288,26 @@ Use the project channels below to get in touch.
 | `docs/BRANDING-ASSETS.md` | Branding asset notes |
 | `docs/REPOSITORY-SETUP.md` | Repository setup notes for maintainers |
 | `.github/workflows/validate-userscript.yml` | Basic JavaScript syntax check on GitHub |
-| `assets/a2id-readme-banner.png` | README banner |
+| `assets/a2id-readme-banner.png` | A2iD README banner |
 | `assets/a2id-avatar.png` | Square A2iD avatar |
 
 ## Maintainer
 
 **A2iD**
 
-**[Telegram](https://t.me/theA2id) 💤 | [GitHub](https://github.com/afijulL/A2iD-Quality-Inspector) 🎑 | [Email](mailto:a2id.code@gmail.com) 🫧**
-  
----
+- **GitHub:** [afijulL](https://github.com/afijulL)
+- **Telegram:** [theA2iD](https://t.me/theA2iD)
+- **Email:** [a2id.code@gmail.com](mailto:a2id.code@gmail.com)
 
-<p align="center">
-  <strong>A2iD Quality Inspector</strong><br>
-  <sub>Quality • Artwork • Lyrics • Metadata</sub>
-</p>
+## Disclaimer
 
-<p align="center">
-  <sub>Apple Music and Apple are trademarks of Apple Inc. A2iD is an independent project and is not affiliated with, endorsed by, or sponsored by Apple Inc.</sub>
-</p>
+A2iD Quality Inspector is an independent, unofficial project. It is not affiliated with, endorsed by, or sponsored by Apple Inc.
+
+Apple and Apple Music are trademarks of Apple Inc.
 
 ---
 
-**License:** No open-source license is currently included. Unless a license is added by the maintainer, normal copyright applies. Viewing the source does not grant permission to redistribute or modify it.
+<p align="center">
+  <strong>Think. Build. Improve. Repeat.</strong><br>
+  <sub>Made with care by A2iD.</sub>
+</p>

@@ -367,27 +367,24 @@ A2iD-Quality-Inspector/
 │   └── REPOSITORY-SETUP.md
 │
 └── .github/
-
+```
 The root directory contains the current userscript. Previous versions are retained in the archive.
 
 <a id="maintainer"></a>
+## 🧬 Maintainer
 
-🧬 Maintainer
+**A2iD**
 
-A2iD
+**[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
 
-"Telegram" (https://t.me/theA2iD) 💤 | "GitHub" (https://github.com/afijulL) 🎑 | "Email" (mailto:a2id.code@gmail.com) 🫧
-
-«For questions, bug reports and project-related discussions, use the contact links above.»
+> For questions, bug reports and project-related discussions, use the contact links above.
 
 <a id="license"></a>
-
-📜 License
+## 📜 License
 
 No licence has been assigned to this repository. Unless a licence is added, the project remains protected by applicable copyright laws, and reuse, redistribution or modification is not automatically permitted.
 
 <a id="disclaimer"></a>
-
-📝 Disclaimer
+## 📝 Disclaimer
 
 A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.

@@ -31,7 +31,6 @@ It brings music quality inspection, artwork information, lyrics tools, metadata,
 
 The project is designed with Firefox for Android as its primary browser target, while also supporting Desktop Firefox.
 
-
 > A2iD is an inspection tool, not a standalone music player or an audio decryption utility.
 
 ## Contents
@@ -369,7 +368,7 @@ A2iD-Quality-Inspector/
 │
 └── .github/
 ```
-The root directory contains the current userscript. Previous versions are retained in the archive.
+- The root directory contains the current userscript. Previous versions are retained in the archive.
 
 <a id="maintainer"></a>
 ## 🧬 Maintainer
@@ -378,15 +377,14 @@ The root directory contains the current userscript. Previous versions are retain
 
 **[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
 
-
 > For questions, bug reports and project-related discussions, use the contact links above.
 
 <a id="license"></a>
 ## 📜 License
 
-No licence has been assigned to this repository. Unless a licence is added, the project remains protected by applicable copyright laws, and reuse, redistribution or modification is not automatically permitted.
+- No licence has been assigned to this repository. Unless a licence is added, the project remains protected by applicable copyright laws, and reuse, redistribution or modification is not automatically permitted.
 
 <a id="disclaimer"></a>
 ## 📝 Disclaimer
 
-A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.
+- A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.

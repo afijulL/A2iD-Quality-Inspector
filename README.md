@@ -420,6 +420,8 @@ AM-A2iD/
 
 **[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
 
+- Ideas & Suggestions Are Always Welcomed.
+
 > For questions, bug reports and project-related discussions, use the contact links above.
 
 <a id="license"></a>
@@ -430,4 +432,4 @@ AM-A2iD/
 <a id="disclaimer"></a>
 ## 📝 Disclaimer
 
-**- A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.**
+- AM-A2iD is an independent, unofficial project and is not affiliated with, endorsed by or sponsored by Apple Inc. Apple and Apple Music are trademarks of Apple Inc.

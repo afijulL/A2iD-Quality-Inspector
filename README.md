@@ -3,10 +3,9 @@
 </p>
 
 <h1 align="center">A2iD Quality Inspector</h1>
-
+<strong>Inspect Apple Music beyond playback.</strong><br>
+  
 <p align="center">
-  <strong>Inspect Apple Music beyond playback.</strong><br>
-  Quality · Artwork · Lyrics · Metadata
 </p>
 
 <p align="center">

@@ -5,7 +5,7 @@
 <h1 align="center">AM-A2iD<br><sub><sub>Inspect beyond Apple Music Playback.</sub></sub></h1>
   
 <p align="center">
-  🎵 Explore · Inspect · Understand
+   Explore · Inspect · Understand 
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ---
 
-_A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web._
+A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
 
 - It brings music quality inspection, artwork information, lyrics tools, metadata, credits and regional availability checks into one interface.
 
@@ -64,13 +64,13 @@ _A2iD Quality Inspector is a Tampermonkey userscript that helps explore technica
 | Information | Details |
 |---|---|
 | Project | A2iD Quality Inspector |
-| Current version | 2.9.16 |
+| Current version | `2.9.16` |
 | Platform | Apple Music Web |
 | Userscript manager | Tampermonkey |
 | Primary browser | Firefox for Android |
 | Additional browser | Desktop Firefox |
 | Project type | Browser userscript |
-| Interface language | English |
+| Interface language | `English` |
 
 <a id="features"></a>
 ## ✨ Features
@@ -101,6 +101,13 @@ Inspect artwork information and available media assets.
 - Animated artwork MP4 support.
 - M3U8 URL copying.
 - Supported fragmented MP4 processing.
+
+  **Note:**  If you're on Termux/FFmpeg on Android and want even faster native downloads, you can also tap the .M3U8 button and run:
+  
+```Bash
+ffmpeg -i "PASTE_M3U8_URL" -c copy Square_Animated.mp4
+```
+- Your File Will be Saved as 'Square_Animated.mp4'.
 
 Animated artwork and media processing depend on the assets and data provided by Apple.
 

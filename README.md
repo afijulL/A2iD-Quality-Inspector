@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/afijulL/AM-A2iD">
-    <img src="https://img.shields.io/badge/version-2.9.16-blue?style=flat-square" alt="Version 2.9.16">
+    <img src="https://img.shields.io/badge/version-2.9.16-blue?style=for-the-badge" alt="Version 2.9.16">
   </a>
   <img src="https://img.shields.io/badge/platform-Apple%20Music-black?style=flat-square" alt="Apple Music Web">
   <img src="https://img.shields.io/badge/manager-Tampermonkey-orange?style=flat-square" alt="Tampermonkey">

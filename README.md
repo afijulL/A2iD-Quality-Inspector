@@ -31,6 +31,7 @@ It brings music quality inspection, artwork information, lyrics tools, metadata,
 
 The project is designed with Firefox for Android as its primary browser target, while also supporting Desktop Firefox.
 
+
 > A2iD is an inspection tool, not a standalone music player or an audio decryption utility.
 
 ## Contents
@@ -376,6 +377,7 @@ The root directory contains the current userscript. Previous versions are retain
 **A2iD**
 
 **[Telegram](https://t.me/theA2iD) 💤 | [GitHub](https://github.com/afijulL) 🎑 | [Email](mailto:a2id.code@gmail.com)** 🫧
+
 
 > For questions, bug reports and project-related discussions, use the contact links above.
 

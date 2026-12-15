@@ -36,7 +36,7 @@ The project is designed with Firefox for Android as its primary browser target, 
 
 ## Contents
 
-- [🎡 Overview](#🎡overview)
+- [🎡 Overview](#overview)
 - [✨ Features](#features)
   - [🎑 Quality Inspector](#quality-inspector)
   - [🫧 Artwork Inspector](#artwork-inspector)
@@ -44,7 +44,7 @@ The project is designed with Firefox for Android as its primary browser target, 
   - [🍡 Metadata and Credits](#metadata-and-credits)
   - [🧧 Region Checker](#region-checker)
   - [💽 Now Playing](#now-playing)
-  - [Diagnostics and Cache](#diagnostics-and-cache)
+  - [🔬 Diagnostics and Cache](#diagnostics-and-cache)
 - [📋 Requirements](#requirements)
 - [📦 Installation](#installation)
 - [🪀 How to Use](#how-to-use)
@@ -56,8 +56,8 @@ The project is designed with Firefox for Android as its primary browser target, 
 - [🧶 Reporting Issues](#reporting-issues)
 - [🍫 Version History](#version-history)
 - [🎍 Repository Structure](#repository-structure)
-- 🍥 [Maintainer](#maintainer)
-- 📝 [Disclaimer](#disclaimer)
+- [🧬 Maintainer](#maintainer)
+- [📝 Disclaimer](#disclaimer)
 
 ## 🎡 Overview
 
@@ -74,7 +74,7 @@ The project is designed with Firefox for Android as its primary browser target, 
 
 ## ✨ Features
 
-### Quality Inspector
+### 🎑 Quality Inspector
 
 Explore the audio quality information available for Apple Music tracks and playlists.
 
@@ -88,7 +88,7 @@ Explore the audio quality information available for Apple Music tracks and playl
 - Copy List for playlist information.
 - HLS/ALAC stream inspection when the required playback data is available.
 
-### Artwork Inspector
+### 🫧 Artwork Inspector
 
 Inspect artwork information and available media assets.
 

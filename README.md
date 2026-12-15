@@ -4,88 +4,249 @@
 
 <h1 align="center">A2iD Quality Inspector</h1>
 
-<p align="center">Inspect Apple Music beyond playback.</p>
+<p align="center">
+  <strong>Inspect Apple Music beyond playback.</strong><br>
+  Quality · Artwork · Lyrics · Metadata
+</p>
 
-A lightweight Tampermonkey userscript for exploring Apple Music quality, artwork, lyrics, metadata and regional availability.
+<p align="center">
+  <a href="https://github.com/afijulL/A2iD-Quality-Inspector">
+    <img src="https://img.shields.io/badge/version-2.9.16-blue?style=flat-square" alt="Version 2.9.16">
+  </a>
+  <img src="https://img.shields.io/badge/platform-Apple%20Music%20Web-black?style=flat-square" alt="Apple Music Web">
+  <img src="https://img.shields.io/badge/manager-Tampermonkey-orange?style=flat-square" alt="Tampermonkey">
+  <img src="https://img.shields.io/badge/browser-Firefox-purple?style=flat-square" alt="Firefox">
+</p>
+
+<p align="center">
+  <a href="https://github.com/afijulL/A2iD-Quality-Inspector/blob/main/CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/afijulL/A2iD-Quality-Inspector/issues">Report an issue</a> ·
+  <a href="https://github.com/afijulL/A2iD-Quality-Inspector">Repository</a>
+</p>
+
+---
+
+A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
+
+It brings music quality inspection, artwork information, lyrics tools, metadata, credits and regional availability checks into one interface.
+
+The project is designed with Firefox for Android as its primary browser target, while also supporting Desktop Firefox.
+
+> A2iD is an inspection tool, not a standalone music player or an audio decryption utility.
+
+## Contents
+
+- [Overview](#overview)
+- [Features](#features)
+  - [Quality Inspector](#quality-inspector)
+  - [Artwork Inspector](#artwork-inspector)
+  - [Lyrics Inspector](#lyrics-inspector)
+  - [Metadata and Credits](#metadata-and-credits)
+  - [Region Checker](#region-checker)
+  - [Now Playing](#now-playing)
+  - [Diagnostics and Cache](#diagnostics-and-cache)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [How to Use](#how-to-use)
+- [Understanding Quality Information](#understanding-quality-information)
+- [Subscription and Data Access](#subscription-and-data-access)
+- [Compatibility](#compatibility)
+- [Limitations](#limitations)
+- [Troubleshooting](#troubleshooting)
+- [Reporting Issues](#reporting-issues)
+- [Version History](#version-history)
+- [Repository Structure](#repository-structure)
+- [Maintainer](#maintainer)
+- [Disclaimer](#disclaimer)
 
 ## Overview
 
-| Detail | Information |
+| Information | Details |
 |---|---|
+| Project | A2iD Quality Inspector |
 | Current version | 2.9.16 |
 | Platform | Apple Music Web |
 | Userscript manager | Tampermonkey |
 | Primary browser | Firefox for Android |
 | Additional browser | Desktop Firefox |
-
-## Installation
-
-1. Install and enable [Tampermonkey](https://www.tampermonkey.net/) in a supported Firefox browser.
-2. Open the [A2iD v2.9.16 userscript](https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js).
-3. Follow the installation prompt.
-4. Open or reload [Apple Music](https://music.apple.com/).
-
-For manual installation, open the [userscript source](A2iD-Quality.Inspector.v2.9.16.js), copy its contents into a new Tampermonkey script and save.
+| Project type | Browser userscript |
+| Interface language | English |
 
 ## Features
 
 ### Quality Inspector
 
-- Hi-Res Lossless, Lossless, Dolby Atmos, Dolby Audio and AAC Stereo classification.
-- Available codecs, variants, sample rates, bit depths and channels when verifiable.
-- Track and playlist quality breakdowns.
-- Filtering and pagination for large playlists.
-- Copy Specs and Copy List.
-- HLS/ALAC stream inspection when the required playback data is available.
+Explore the audio quality information available for Apple Music tracks and playlists.
 
-Catalog quality describes advertised availability, not necessarily the exact stream delivered.
+- Hi-Res Lossless and Lossless classification.
+- Dolby Atmos and Dolby Audio identification.
+- AAC Stereo classification.
+- Available codecs, audio variants, sample rates, bit depths and channel information when verifiable.
+- Track-level and playlist-level quality breakdowns.
+- Filtering and pagination for large playlists.
+- Copy Specs for formatted quality information.
+- Copy List for playlist information.
+- HLS/ALAC stream inspection when the required playback data is available.
 
 ### Artwork Inspector
 
+Inspect artwork information and available media assets.
+
 - High-resolution static artwork.
-- Available image dimensions and formats.
+- Artwork dimensions and available image formats.
 - Square and tall animated artwork when supplied by Apple.
 - Animated artwork MP4 support.
 - M3U8 URL copying.
 - Supported fragmented MP4 processing.
 
+Animated artwork and media processing depend on the assets and data provided by Apple.
+
 ### Lyrics Inspector
 
-- Plain, LRC and TTML lyrics.
-- Line and syllable-level timing when available.
+Work with different lyrics formats and their available timing information.
+
+- Plain lyrics.
+- LRC lyrics.
+- TTML lyrics.
+- Line-level and syllable-level timing when available.
 - Translation and transliteration annotations.
 - Romaji support.
-- Timing offset adjustment.
-- Copy, download and ZIP export.
+- Lyrics timing offset adjustment.
+- Copy and download options.
+- ZIP export.
 - Instrumental and no-lyrics detection.
 - Salt Player-oriented formatting.
 
+The availability and completeness of lyrics depend on the content supplied by Apple.
+
 ### Metadata and Credits
 
-- Songs, albums, playlists, music videos, stations and radio episodes.
+Inspect catalog information associated with supported Apple Music content.
+
+- Songs and albums.
+- Playlists.
+- Music videos.
+- Stations and radio episodes.
 - Catalog identifiers and storefront information.
-- Release dates, labels, track details, ISRC and UPC when supplied.
+- Release dates and record labels.
+- Track details, ISRC and UPC when supplied.
 - Credits and contributors.
 - TXT, JSON and ZIP exports.
 
 ### Region Checker
 
-Checks availability across 25 configured Apple Music storefronts.
+Check content availability across **25 configured Apple Music storefronts**.
 
-Results include Available, Unavailable, Unknown and Error. Regional quality information is shown when returned by Apple.
+The checker can report:
+
+- Available
+- Unavailable
+- Unknown
+- Error
+
+Regional quality information is also displayed when returned by Apple.
 
 ### Now Playing
 
-A compact Now Playing indicator with an Inspect action for the current item when the required page information is available.
+A compact Now Playing indicator helps identify the current Apple Music item.
+
+It includes an Inspect action for the current item when the necessary page information is available.
 
 ### Diagnostics and Cache
 
-Tampermonkey menu commands:
+Built-in tools help with troubleshooting and collecting technical information.
+
+Available Tampermonkey menu commands:
 
 - Clear A2iD Cache
 - Copy A2iD Diagnostics
 
-Review diagnostic output for private information before sharing it.
+Always review diagnostic output for private information before sharing it.
+
+## Requirements
+
+Before installing A2iD, you need:
+
+1. A supported Firefox browser.
+2. Tampermonkey installed and enabled.
+3. Access to Apple Music Web.
+4. An internet connection.
+
+Some features also depend on Apple's account access, session information and the availability of specific catalog or playback data.
+
+## Installation
+
+### Method 1 — Direct installation
+
+1. Install and enable [Tampermonkey](https://www.tampermonkey.net/) in Firefox.
+2. Open the current A2iD userscript:
+
+   **[Install A2iD Quality Inspector v2.9.16](https://raw.githubusercontent.com/afijulL/A2iD-Quality-Inspector/main/A2iD-Quality.Inspector.v2.9.16.js)**
+
+3. Follow the userscript installation prompt.
+4. Open or reload [Apple Music](https://music.apple.com/).
+5. Confirm that Tampermonkey is enabled for the website.
+
+### Method 2 — Manual installation
+
+1. Open the [v2.9.16 userscript source](A2iD-Quality.Inspector.v2.9.16.js).
+2. Copy the complete source.
+3. Open the Tampermonkey dashboard.
+4. Create a new userscript.
+5. Replace the editor contents with the copied source.
+6. Save the script.
+7. Reload Apple Music.
+
+## How to Use
+
+After installation:
+
+1. Open Apple Music Web in Firefox.
+2. Navigate to a supported song, album, playlist or other supported content page.
+3. Allow the page and its available information to load.
+4. Open the A2iD interface.
+5. Select the inspection section you need.
+6. Use the available copy, download, export or inspection actions.
+
+The information shown depends on the content type and data Apple makes available to the page.
+
+### Available inspection areas
+
+| Section | Main purpose |
+|---|---|
+| Quality | Audio quality and available stream information |
+| Artwork | Static and animated artwork information |
+| Lyrics | Lyrics formats, timing and exports |
+| Metadata | Catalog information and identifiers |
+| Credits | Contributors and credit information |
+| Region Checker | Storefront availability |
+| Now Playing | Current item inspection |
+| Diagnostics | Troubleshooting and cache tools |
+
+## Understanding Quality Information
+
+A2iD distinguishes between verified playback information and catalog-level quality availability.
+
+### Verified information
+
+When the required playback information is available, A2iD can report exact ALAC bit-depth and sample-rate pairs.
+
+Verified stream information takes priority over catalog fallback information.
+
+### Catalog fallback
+
+When an exact ALAC bit-depth/sample-rate pair cannot be verified, Copy Specs can use Apple's catalog `audioVariants` or quality badges as an availability fallback.
+
+Introduced in v2.9.15 and retained in v2.9.16:
+
+| Catalog availability | Fallback label |
+|---|---|
+| Hi-Res Lossless | `[24B-192kHz]` |
+| Lossless-only | `[24B-48kHz]` |
+
+These values describe catalog availability. They must not be interpreted as measurements of the exact delivered stream.
+
+For playlists containing multiple quality tiers, mixed-tier information is retained and the available maximum tier is shown.
 
 ## Subscription and Data Access
 
@@ -99,62 +260,97 @@ These are general access expectations, not guarantees that every item or field w
 
 ## Compatibility
 
-A2iD is developed with Firefox for Android as the primary target and Desktop Firefox as an additional target. Tampermonkey is required.
+| Environment | Priority |
+|---|---|
+| Firefox for Android | Primary |
+| Desktop Firefox | Additional |
+| Tampermonkey | Required |
 
-Behaviour may vary with browser versions, device resources, Apple Music website changes, account access and available content.
+Behaviour may vary depending on:
 
-## Accuracy and Limitations
+- Browser and userscript manager versions.
+- Device resources.
+- Apple Music website changes.
+- Account and subscription access.
+- Storefront and content availability.
+
+## Limitations
 
 - A2iD is an inspection userscript, not a standalone music player.
 - It does not decrypt protected Apple Music audio.
-- It does not guarantee that every codec or media format can be played on every device.
-- Catalog quality labels represent advertised availability, not necessarily the delivered stream.
+- It does not guarantee playback compatibility for every codec or media format.
+- Catalog quality labels do not necessarily represent the exact delivered stream.
 - Exact bit-depth and sample-rate reporting requires verifiable playback information.
 - Lyrics, translations, transliterations and timing depend on Apple's supplied data.
 - Animated artwork depends on Apple's available motion assets.
 - Regional availability and credits may be incomplete or unknown.
-
-### Quality fallback in v2.9.16
-
-When an exact ALAC bit-depth/sample-rate pair cannot be verified, Copy Specs can use Apple's catalog audioVariants or quality badges as an availability fallback.
-
-- Hi-Res Lossless can produce `[24B-192kHz]`.
-- Lossless-only can produce `[24B-48kHz]`.
-- Verified stream measurements take priority.
-- Mixed-tier playlists remain identified as mixed and show the available maximum tier.
-
-Fallback values are catalog availability labels, not measurements of the exact delivered stream.
+- Features may change or stop working if Apple changes its website or data responses.
 
 ## Troubleshooting
 
-1. Confirm Tampermonkey is enabled for music.apple.com.
-2. Reload Apple Music after installing or updating.
-3. Check whether Apple supplies the missing data and whether the required account access is available.
-4. Use Copy A2iD Diagnostics when investigating an issue.
+| Problem | What to check |
+|---|---|
+| A2iD does not appear | Confirm Tampermonkey is enabled for Apple Music. |
+| Information is missing | Check whether Apple supplies the required data. |
+| Quality information is incomplete | Check playback availability and whether exact stream information can be verified. |
+| Lyrics are unavailable | Check content availability and account access. |
+| Artwork is not animated | Confirm Apple supplies motion artwork for that item. |
+| A feature stops working | Reload Apple Music and check for website changes. |
+
+When investigating a problem:
+
+1. Confirm that A2iD is enabled.
+2. Reload Apple Music.
+3. Check whether the issue affects one item or multiple items.
+4. Use **Copy A2iD Diagnostics** if needed.
 5. Review diagnostic output for private information before sharing it.
 
 ## Reporting Issues
 
-When reporting a reproducible issue, include:
+If you encounter a reproducible bug, please provide:
 
 - A2iD version.
-- Firefox and Tampermonkey versions.
+- Firefox version.
+- Tampermonkey version.
 - Android or desktop environment.
-- Affected Apple Music page type.
-- Steps to reproduce.
+- Affected Apple Music page or content type.
+- Steps to reproduce the issue.
 - Relevant diagnostic output after checking it for private information.
 
-[Open a GitHub issue](https://github.com/afijulL/A2iD-Quality-Inspector/issues).
+**[Open a GitHub issue](https://github.com/afijulL/A2iD-Quality-Inspector/issues)**
+
+Clear reproduction steps and relevant diagnostic information make problems easier to investigate.
+
+## Version History
+
+| Version | Description |
+|---|---|
+| **2.9.16** | Current release. Fixes playlist merge selection, adds Region Checker request timeouts, restricts intercepted HLS manifest parsing to HTTPS Apple media/CDN hosts, and corrects the diagnostics version. |
+| [2.9.15](archive/v2.9.15/A2iD-Quality.Inspector.v2.9.15.js) | Introduced catalog quality availability fallback for Copy Specs. Retained for reference and rollback. |
+
+For detailed release changes, see the **[CHANGELOG](CHANGELOG.md)**.
 
 ## Repository Structure
 
-| Path | Purpose |
-|---|---|
-| `A2iD-Quality.Inspector.v2.9.16.js` | Current userscript |
-| [`v2.9.15`](archive/v2.9.15/A2iD-Quality.Inspector.v2.9.15.js) | Previous version |
-| `CHANGELOG.md` | Version history |
-| `docs/` | Project documentation |
-| `.github/` | Repository workflows |
+```text
+A2iD-Quality-Inspector/
+│
+├── A2iD-Quality.Inspector.v2.9.16.js
+├── README.md
+├── CHANGELOG.md
+│
+├── archive/
+│   └── v2.9.15/
+│       └── A2iD-Quality.Inspector.v2.9.15.js
+│
+├── docs/
+│   ├── BRANDING-ASSETS.md
+│   └── REPOSITORY-SETUP.md
+│
+└── .github/
+```
+
+The root directory contains the current userscript. Previous versions are retained in the archive.
 
 ## Maintainer
 
@@ -164,12 +360,18 @@ When reporting a reproducible issue, include:
 - Telegram: [theA2iD](https://t.me/theA2iD)
 - Email: [a2id.code@gmail.com](mailto:a2id.code@gmail.com)
 
+For questions, bug reports and project-related discussions, use the contact links above.
+
 ## Disclaimer
 
 A2iD Quality Inspector is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by Apple Inc.
 
 Apple and Apple Music are trademarks of Apple Inc.
 
+No licence file is currently included in this repository.
+
 ---
 
-**Think. Build. Improve. Repeat.**
+<p align="center">
+  <strong>Think. Build. Improve. Repeat.</strong>
+</p>

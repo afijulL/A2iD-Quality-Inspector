@@ -3,27 +3,17 @@
 </p>
 
 <h1 align="center">AM-A2iD<br><sub><sub>Inspect beyond Apple Music Playback.</sub></sub></h1>
-  
-<p align="center">
-   Explore · Inspect · Understand 
+
 </p>
 
 <p align="center">
   <a href="https://github.com/afijulL/AM-A2iD">
     <img src="https://img.shields.io/badge/version-2.9.16-blue?style=flat-square" alt="Version 2.9.16">
   </a>
-  <img src="https://img.shields.io/badge/platform-Apple%20Music%20Web-black?style=flat-square" alt="Apple Music Web">
+  <img src="https://img.shields.io/badge/platform-Apple%20Music-black?style=flat-square" alt="Apple Music Web">
   <img src="https://img.shields.io/badge/manager-Tampermonkey-orange?style=flat-square" alt="Tampermonkey">
   <img src="https://img.shields.io/badge/browser-Firefox-purple?style=flat-square" alt="Firefox">
 </p>
-
-<p align="center">
-  <a href="https://github.com/afijulL/AM-A2iD/blob/main/CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/afijulL/AM-A2iD/issues">Report an issue</a> ·
-  <a href="https://github.com/afijulL/AM-A2iD">Repository</a>
-</p>
-
----
 
 A2iD Quality Inspector is a Tampermonkey userscript that helps explore technical information available through Apple Music Web.
 
